@@ -22,7 +22,7 @@ Then in Claude Code, restart your session or just ask a startup question — Cla
 
 **One-liner to paste into Claude Code** to install + configure the skill:
 
-> Clone https://github.com/jochemspaik/lenny-coach into `~/.claude/skills/lenny-coach`, then open `SKILL.md`, find the "User context" section, and interview me to fill it in with my company's specifics (what we do, business model, target customers, stage, positioning challenge, founders).
+> Clone https://github.com/jochemspaik/lenny-coach into `~/.claude/skills/lenny-coach`, then open `SKILL.md`, find the "User context" section, and fill it in with my company's specifics (what we do, business model, target customers, stage, positioning challenge, founders) — interview me only for the gaps you can't figure out from what you already know about me.
 
 ## Use
 
